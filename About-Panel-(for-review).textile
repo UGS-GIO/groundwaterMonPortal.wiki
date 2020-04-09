@@ -1,0 +1,14 @@
+<h2><b>Take a look at <a href="https://geology.utah.gov/apps/qfaults/index.html" target="_blank"> qFaults' "About Panel"</a> for a good template for the following items)</b>:</h2>
+<b>1) About Application (required):</b>
+
+<b>2) Related Information (e.g. links)</b>
+
+<b>3) Database Contents (optional – also can be in own panel)</b>
+
+<b>4) Background & Acknowledgments (optional – also can be in own panel)</b>
+
+<b>5) Contacts (required – also can be in own panel)</b>
+
+<b>6) Disclaimer (also can be in own panel)</b>
+
+<b>7) Application Instructions</b>
