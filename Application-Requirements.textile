@@ -1,5 +1,5 @@
 <b>Template:</b>
-Keep current template that Brian S. developed
+Keep current template that Brian S. developed (to be converted to Calcite in future)
 
 <b>Project Timing:</b>
 What time does this project need completed by?
