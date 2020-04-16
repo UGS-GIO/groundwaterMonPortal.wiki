@@ -14,19 +14,24 @@ What time does this project need completed by?
 
 <b>Project Scope:</b>
 1) What data layer(s) do you want? (point/polygon/line/raster)
--ask Paul
+-Well/Spring points
 
 2) What do you want the popups to look like?
--ask Paul
+ID: 
+Name: 
+Type: 
+Description:
+Location: 
 
 3) What attributes do you want shown in the popups?
 -Will be covered in Martha's DB Design Wiki (wiki or something of Martha's choosing)
 
 4) What layers do you want on by default?
--ask Paul
+-Wells/Springs
 
 5) What kind of search functionality do you need (if any)?
--ask Paul
+-Search by: 
+Site, Location, Project, Location Type
 
 6) Please outline any other functionality you require in this document:
 -ask Paul
