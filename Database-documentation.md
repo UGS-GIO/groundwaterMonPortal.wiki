@@ -1,3 +1,6 @@
 Schema document: https://docs.google.com/spreadsheets/d/1v5ZCkXH8wTiPPDueov21UQphPb7E_xiV0NBMjib0JoE/edit#gid=1252278632
 
 Workflow diagram: https://drive.google.com/file/d/1NMRfUyCOexRFhDyIKVLxwHzyGDKHin6g/view
+
+https://lucid.app/lucidchart/512cfe76-6641-43c7-8f77-c483c193e4b5/edit?page=0_0#
+https://lucid.app/lucidchart/822ae179-4c93-4173-b145-6557bd85eb0f/edit?page=eNbqbEM6f5NI#
