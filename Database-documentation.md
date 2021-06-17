@@ -5,3 +5,5 @@ Workflow diagram: https://drive.google.com/file/d/1NMRfUyCOexRFhDyIKVLxwHzyGDKHi
 https://lucid.app/lucidchart/512cfe76-6641-43c7-8f77-c483c193e4b5/edit?page=0_0#
 
 https://lucid.app/lucidchart/822ae179-4c93-4173-b145-6557bd85eb0f/edit?page=eNbqbEM6f5NI#
+
+All date columns must be formatted by day-month-year military time. For example October 2, 2020 at 1pm would be 02-10-2020 13:00
