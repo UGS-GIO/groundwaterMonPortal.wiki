@@ -10,11 +10,12 @@ A redesigned site should have all the core functionality of the [current site](h
 
 Some of the potential improvements over the existing portal would be the following:
 1. must be a sustainable and maintainable design;  we have already been through this process twice;
-2. Fast graphing of the dataset; for the graphs, its ok if the site displays aggregated or "dumbed-down" data if it means we can get a rapid look of the entire duration of measurement;
-2. it would be very useful to view other data in graph form (temperature, specific conductance) that exist in the same table as the 
+2. Fast graphing of the dataset; for the graphs, its ok if the site displays aggregated or "dumbed-down" data if it means we can get a rapid look of the entire duration of measurement; see https://github.com/UGS-GIO/groundwater/issues/17 
+3. Display of manual measurement points on the time series graphs; right now only the transducer data show up; see https://github.com/UGS-GIO/groundwater/issues/13 
+2. it would be very useful to view other data in graph form (temperature, specific conductance) that exist in the same table as the water level data; see https://github.com/UGS-GIO/groundwater/issues/5  
 3. it would be nice if there was an api to easily access data programmatically
 4. ideally, the time series data should not be tied to an database wrapped in an esri product;
-5. it would be cool to have some statistic or representations of the data gaps for each station
+5. it would be cool to have some statistic or representations of the data gaps for each station (gantt charts or similar)
 6. Ability to access chemistry data for a site; currently, we host chemistry data through the national portal, which is a nice site (https://www.waterqualitydata.us/portal/ )
 
 
