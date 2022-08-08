@@ -8,4 +8,6 @@ https://lucid.app/lucidchart/822ae179-4c93-4173-b145-6557bd85eb0f/edit?page=eNbq
 
 All date columns must be formatted by day-month-year military time. For example October 2, 2020 at 1pm would be 02-10-2020 13:00
 
+Data service (must be overwritten with new data): https://webmaps.geology.utah.gov/arcgis/rest/services/Groundwater/GWDP/MapServer
+
 UGS groundwater data is shared via this web application and with the USGS - NGWMN services. To share data with NGWMN, use the workflow here: https://docs.google.com/document/d/1tGEZSZwXTcc4r_GYo5lX6vQPCoJqXrPdrm5BvKx_du0/edit?usp=sharing 
