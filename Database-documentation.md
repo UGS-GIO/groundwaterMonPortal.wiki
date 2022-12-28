@@ -1,6 +1,6 @@
 Field descriptions - monitoring locations: https://docs.google.com/spreadsheets/d/1v5ZCkXH8wTiPPDueov21UQphPb7E_xiV0NBMjib0JoE/edit#gid=1252278632
 
-Database and workflow diagram: https://drive.google.com/file/d/1NMRfUyCOexRFhDyIKVLxwHzyGDKHin6g/view
+Database and workflow diagram (All lucid and Gdrive documents are maintained by Paul): https://drive.google.com/file/d/1NMRfUyCOexRFhDyIKVLxwHzyGDKHin6g/view
 
 https://lucid.app/lucidchart/512cfe76-6641-43c7-8f77-c483c193e4b5/edit?page=0_0#
 
