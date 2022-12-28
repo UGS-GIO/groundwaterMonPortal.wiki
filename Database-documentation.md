@@ -10,6 +10,9 @@ All date columns must be formatted by day-month-year military time. For example 
 
 Data service (must be overwritten with new data): https://webmaps.geology.utah.gov/arcgis/rest/services/Groundwater/GWDP/MapServer
 
+![image](https://user-images.githubusercontent.com/11522897/209836772-14e2b7b9-de90-4935-a07b-b02bf43b0cc1.png)
+
+
 UGS groundwater data is shared via this web application and with the USGS - NGWMN services. To share data with NGWMN, use the workflow here: https://docs.google.com/document/d/1tGEZSZwXTcc4r_GYo5lX6vQPCoJqXrPdrm5BvKx_du0/edit?usp=sharing 
 
 **Data additions workflow**: Paul or I create a version of the database (Paul appends data to the readings table and I append data to the flow table and the notes table) and append the data to the version. Once added, the post/reconcile process is run to post and reconcile to the SAFETY version. Once that is done, the SAFETY version is posted to the DEFAULT version. I run compress, and anaylze datasets at this time too. Once completed, the summary table script also must be run to create the tables that feed the web application. The tables that feed the web application are called "readings_day_avg", "readings_month_avg", "flow_day_avg" and "flow_month_avg" in the database. Creating query layers didn't work, so we chose to create tables instead (query layers were too slow). The reconcile/post script and the summary table script are in this github account (https://github.com/UGS-GIO/groundwaterMonPortal/tree/master/python_scripts). If the scripts don't work, run the reconcile/post process in ArcGIS Pro, then run the summary script in you favorite IDE. Once done, go to ArcGIS Server and restart the groundwater-gwdp service. You might have to repeat the entire process multiple times for unknown reasons. 
