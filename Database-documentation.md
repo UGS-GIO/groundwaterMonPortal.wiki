@@ -10,8 +10,14 @@ All date columns must be formatted by day-month-year military time. For example 
 
 Data service (must be overwritten with new data): https://webmaps.geology.utah.gov/arcgis/rest/services/Groundwater/GWDP/MapServer
 
-![image](https://user-images.githubusercontent.com/11522897/209836772-14e2b7b9-de90-4935-a07b-b02bf43b0cc1.png)
+Below are the layer ids for the data service:
+![image](https://user-images.githubusercontent.com/11522897/209836891-fa57eb6b-03da-40d2-b5d9-09bef371e241.png)
 
+
+
+
+
+NGWMN information:
 
 UGS groundwater data is shared via this web application and with the USGS - NGWMN services. To share data with NGWMN, use the workflow here: https://docs.google.com/document/d/1tGEZSZwXTcc4r_GYo5lX6vQPCoJqXrPdrm5BvKx_du0/edit?usp=sharing 
 
